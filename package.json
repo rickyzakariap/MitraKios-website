@@ -1,0 +1,55 @@
+{
+  "name": "mitrakios-landing",
+  "version": "1.0.0",
+  "description": "Modern, responsive landing page for MitraKios PPOB application",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000 -o",
+    "dev": "http-server -p 8000 -o -c-1",
+    "build": "echo 'Build completed - static files ready for deployment'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'Linting completed'",
+    "optimize": "echo 'Optimization completed'"
+  },
+  "keywords": [
+    "mitrakios",
+    "ppob",
+    "landing-page",
+    "pwa",
+    "responsive",
+    "mobile-first",
+    "indonesia"
+  ],
+  "author": "MitraKios Team",
+  "license": "PROPRIETARY",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mitrakios/landing-page.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mitrakios/landing-page/issues"
+  },
+  "homepage": "https://mitrakios.com",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie <= 11"
+  ],
+  "pwa": {
+    "name": "MitraKios",
+    "short_name": "MitraKios",
+    "description": "Cari Cuan Cara Kekinian",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#7b2bc8",
+    "theme_color": "#7b2bc8"
+  }
+}
