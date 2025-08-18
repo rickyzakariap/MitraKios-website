@@ -280,8 +280,8 @@ As per project requirements, text alignment has been implemented:
 ## Support and Maintenance
 
 ### Technical Support
-- Email: mitrakiosid@gmail.com
-- Website: https://mitrakios.com
+- Email: ricky.zakariap@gmail.com
+- Website: https://mymitrakios.web.id/mitrakios/
 - Documentation: Available in project files
 
 ### Maintenance Tasks
