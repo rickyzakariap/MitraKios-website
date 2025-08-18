@@ -44,20 +44,19 @@ MitraKios is a comprehensive PPOB (Payment Point Online Bank) application that p
 
 ```
 mitrakios/
-├── index.html                    # Main HTML file with SEO optimization
+├── index.html
 ├── css/
-│   └── styles.css               # Main stylesheet with responsive design
+│   └── styles.css
 ├── js/
-│   └── main.js                  # JavaScript functionality and interactions
-├── sw.js                        # Service Worker for offline capabilities
-├── manifest.json                # PWA manifest file
-├── offline.html                 # Offline page template
-├── robots.txt                   # Search engine crawling instructions
-├── sitemap.xml                  # XML sitemap for SEO
-├── package.json                 # Project dependencies and scripts
-├── .gitignore                   # Git ignore patterns
-├── README.md                    # Project documentation
-└── Landing Page v10 Full.html   # Original reference file
+│   └── main.js
+├── sw.js
+├── manifest.json
+├── offline.html
+├── robots.txt
+├── sitemap.xml
+├── package.json
+├── .gitignore
+└── README.md
 ```
 
 ## Technologies Used
